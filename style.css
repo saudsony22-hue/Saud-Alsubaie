@@ -1,0 +1,25 @@
+/* Custom CSS for Carbon Footprint Calculator */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+.nav-pills .nav-link {
+    color: #495057;
+    font-weight: 500;
+    margin: 0 4px;
+    border-radius: 4px;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #198754;
+    color: white;
+}
